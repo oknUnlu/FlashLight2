@@ -2,13 +2,13 @@ apply plugin: 'com.android.application'
 
 android {
     namespace 'com.okanunlu.flashlight2'
-    compileSdk 34
+    compileSdk 35
     defaultConfig {
         applicationId "com.okanunlu.flashlight2"
         minSdk 21
-        targetSdk 34
-        versionCode 5
-        versionName "1.5"
+        targetSdk 35
+        versionCode 6
+        versionName "1.6"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
     compileOptions {
